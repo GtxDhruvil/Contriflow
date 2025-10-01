@@ -89,21 +89,84 @@
 }
 
 @layer utilities {
+  .hero-grid {
+    background-size: 50px 50px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-position: center;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .starry-bg {
+    background-image: radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1.5px);
+    background-size: 3rem 3rem;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+  }
+
   .gradient-bg {
     background:
-      radial-gradient(at 20% 80%, hsla(207, 98%, 58%, 0.3) 0px, transparent 50%),
-      radial-gradient(at 80% 20%, hsla(28, 100%, 74%, 0.3) 0px, transparent 50%),
-      radial-gradient(at 80% 80%, hsla(165, 50%, 74%, 0.3) 0px, transparent 50%);
+      radial-gradient(ellipse 50% 50% at 50% 0%, hsla(180, 50%, 50%, 0.15), transparent),
+      radial-gradient(at 20% 80%, hsla(207, 98%, 58%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, hsla(28, 100%, 74%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 80% 80%, hsla(165, 50%, 74%, 0.1) 0px, transparent 50%);
     background-color: hsl(var(--background) / 0); /* Make it transparent so the one on parent shows */
     background-repeat: no-repeat;
   }
 
   .dark .gradient-bg {
     background:
-      radial-gradient(at 20% 80%, hsla(207, 98%, 28%, 0.4) 0px, transparent 50%),
-      radial-gradient(at 80% 20%, hsla(28, 100%, 54%, 0.4) 0px, transparent 50%),
-      radial-gradient(at 80% 80%, hsla(165, 50%, 44%, 0.4) 0px, transparent 50%);
+      radial-gradient(ellipse 50% 50% at 50% 0%, hsla(180, 50%, 50%, 0.15), transparent),
+      radial-gradient(at 20% 80%, hsla(207, 98%, 28%, 0.2) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, hsla(28, 100%, 54%, 0.2) 0px, transparent 50%),
+      radial-gradient(at 80% 80%, hsla(165, 50%, 44%, 0.2) 0px, transparent 50%);
     background-color: hsl(var(--background) / 0); /* Make it transparent so the one on parent shows */
     background-repeat: no-repeat;
+  }
+
+  .corner-highlight {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+  }
+  .corner-highlight::before, .corner-highlight::after {
+    content: '';
+    position: absolute;
+    border-color: hsla(180, 100%, 70%, 0.5);
+    border-style: solid;
+  }
+  .corner-top-left::before {
+    top: 0;
+    left: 0;
+    border-width: 2px 0 0 2px;
+    width: 20px;
+    height: 20px;
+  }
+  .corner-top-right::after {
+    top: 0;
+    right: 0;
+    border-width: 2px 2px 0 0;
+    width: 20px;
+    height: 20px;
+  }
+  .corner-bottom-left::before {
+    bottom: 0;
+    left: 0;
+    border-width: 0 0 2px 2px;
+    width: 20px;
+    height: 20px;
+  }
+  .corner-bottom-right::after {
+    bottom: 0;
+    right: 0;
+    border-width: 0 2px 2px 0;
+    width: 20px;
+    height: 20px;
   }
 }
