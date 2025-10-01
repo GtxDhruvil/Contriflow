@@ -44,7 +44,9 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen w-full flex-col bg-background">
-      <div className="absolute inset-0 -z-10 h-full w-full gradient-bg" />
+      <div className="absolute inset-0 -z-10 h-full w-full bg-background">
+        <div className="absolute inset-0 -z-10 h-full w-full gradient-bg" />
+      </div>
       <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur-sm">
         <div className="container flex h-16 items-center space-x-4 sm:justify-between sm:space-x-0">
           <Link href="/" className="flex items-center space-x-2">
@@ -72,7 +74,6 @@ export default function Home() {
       </header>
       <main className="flex-1">
         <section className="container relative flex min-h-[calc(100vh-4rem)] flex-col items-center justify-center gap-6 pb-8 pt-6 text-center md:pb-12 md:pt-10 lg:py-32">
-          <div className="absolute inset-0 -z-10 size-full bg-black/30" />
           <h1 className="font-headline text-4xl font-extrabold leading-tight tracking-tighter text-white sm:text-5xl md:text-6xl lg:text-7xl">
             Reward Open-Source <br className="hidden sm:inline" />
             Contributions Instantly
