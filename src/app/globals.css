@@ -13,7 +13,7 @@
     --popover: 210 25% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 207 98% 58%; /* #2E9AFE */
+    --primary: 221 83% 53%; /* #4F6DDE */
     --primary-foreground: 210 40% 98%;
 
     --secondary: 210 40% 96.1%;
@@ -22,15 +22,15 @@
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 165 50% 74%; /* #A3E4D7 */
-    --accent-foreground: 165 50% 10%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --ring: 221 83% 53%;
 
     --radius: 0.5rem;
 
@@ -51,7 +51,7 @@
     --popover: 224 71% 4%;
     --popover-foreground: 210 40% 98%;
  
-    --primary: 207 98% 58%;
+    --primary: 221 83% 53%;
     --primary-foreground: 210 40% 98%;
  
     --secondary: 217.2 32.6% 17.5%;
@@ -60,15 +60,15 @@
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
  
-    --accent: 165 50% 74%;
-    --accent-foreground: 165 50% 10%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
  
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
  
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 207 98% 58%;
+    --ring: 221 83% 53%;
     
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
@@ -85,88 +85,5 @@
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
-  }
-}
-
-@layer utilities {
-  .hero-grid {
-    background-size: 50px 50px;
-    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-                      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-    background-position: center;
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-  }
-
-  .starry-bg {
-    background-image: radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1.5px);
-    background-size: 3rem 3rem;
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0.1;
-  }
-
-  .gradient-bg {
-    background:
-      radial-gradient(ellipse 50% 50% at 50% 0%, hsla(180, 50%, 50%, 0.15), transparent),
-      radial-gradient(at 20% 80%, hsla(207, 98%, 58%, 0.1) 0px, transparent 50%),
-      radial-gradient(at 80% 20%, hsla(28, 100%, 74%, 0.1) 0px, transparent 50%),
-      radial-gradient(at 80% 80%, hsla(165, 50%, 74%, 0.1) 0px, transparent 50%);
-    background-color: hsl(var(--background) / 0); /* Make it transparent so the one on parent shows */
-    background-repeat: no-repeat;
-  }
-
-  .dark .gradient-bg {
-    background:
-      radial-gradient(ellipse 40% 50% at 50% 0%, hsla(180, 50%, 50%, 0.2), transparent),
-      radial-gradient(at 10% 80%, hsla(207, 98%, 58%, 0.25) 0px, transparent 50%),
-      radial-gradient(at 80% 10%, hsla(28, 100%, 74%, 0.2) 0px, transparent 50%),
-      radial-gradient(at 90% 90%, hsla(165, 50%, 74%, 0.25) 0px, transparent 50%);
-    background-color: hsl(var(--background) / 0); /* Make it transparent so the one on parent shows */
-    background-repeat: no-repeat;
-  }
-
-  .corner-highlight {
-    position: absolute;
-    width: 50px;
-    height: 50px;
-  }
-  .corner-highlight::before, .corner-highlight::after {
-    content: '';
-    position: absolute;
-    border-color: hsla(180, 100%, 70%, 0.5);
-    border-style: solid;
-  }
-  .corner-top-left::before {
-    top: 0;
-    left: 0;
-    border-width: 2px 0 0 2px;
-    width: 20px;
-    height: 20px;
-  }
-  .corner-top-right::after {
-    top: 0;
-    right: 0;
-    border-width: 2px 2px 0 0;
-    width: 20px;
-    height: 20px;
-  }
-  .corner-bottom-left::before {
-    bottom: 0;
-    left: 0;
-    border-width: 0 0 2px 2px;
-    width: 20px;
-    height: 20px;
-  }
-  .corner-bottom-right::after {
-    bottom: 0;
-    right: 0;
-    border-width: 0 2px 2px 0;
-    width: 20px;
-    height: 20px;
   }
 }

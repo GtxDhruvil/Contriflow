@@ -1,24 +1,5 @@
 import type { SVGProps } from 'react';
 
-export function Logo(props: SVGProps<SVGSVGElement>) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      {...props}
-    >
-      <path d="M12 2l5.5 9h-11L12 2z" fill="currentColor" stroke="none" />
-      <path d="M5.5 13h13l-6.5 9-6.5-9z" />
-      <path d="M13.5 13L12 11l-1.5 2" />
-    </svg>
-  );
-}
-
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
     <svg
@@ -31,9 +12,8 @@ export const Icons = {
       strokeLinejoin="round"
       {...props}
     >
-      <path d="M12 2l5.5 9h-11L12 2z" className="text-cyan-400/50" fill="currentColor" stroke="none" />
-      <path d="M5.5 13h13l-6.5 9-6.5-9z" className="text-cyan-400" fill="currentColor" />
-      <path d="M13.5 13L12 11l-1.5 2" stroke="none" fill="hsl(var(--primary))" />
+      <path d="M12.22 2h-0.44a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h0.44a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" />
+      <path d="M18.88 10.5a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-0.44a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2zM5.12 10.5A2 2 0 0 1 3.12 12v6a2 2 0 0 0 2 2h0.44a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2z" />
     </svg>
   ),
 };
